@@ -203,7 +203,7 @@ export function LeadsView() {
   const cartao = (l: Lead) => {
     const atrasado = l.proximo_contacto && l.proximo_contacto <= t;
     return (
-      <div key={l.id} className="pcard" draggable onDragStart={() => setArrastar(l.id)} onDragEnd={() => setArrastar(null)}
+      <div key={l.id} className="dcard" draggable onDragStart={() => setArrastar(l.id)} onDragEnd={() => setArrastar(null)}
         onClick={() => setForm(l)} style={{ background: COR_FASE[l.fase ?? ""] ?? COR_FASE.Qualificação }}>
         <span className="pcab">{l.fecho_previsto ? "Fecha " + dataCurta(l.fecho_previsto) : "Sem data de fecho"}</span>
         <b className="pnome">{l.nome}</b>
